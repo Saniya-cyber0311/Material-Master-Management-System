@@ -10,6 +10,16 @@ ERP | Master Data Management | Business Process Automation | Data Quality
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 
+## Live Demonstration
+
+[![Live Demo](https://img.shields.io/badge/Launch%20Live%20Demo-00875A?style=for-the-badge&logo=github&logoColor=white)](https://saniya-cyber0311.github.io/Material-Master-Management-System/)
+
+Explore a simplified interactive demonstration of the application
+using fictional data and simulated user roles.
+
+The production system, original source code and organizational
+data remain confidential.
+
 # Project Overview
 
 During my internship in the IT and ERP department of a manufacturing
