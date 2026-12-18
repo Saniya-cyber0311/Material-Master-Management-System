@@ -45,7 +45,7 @@ challenges.
 
 # Key Features
 
-# Material Duplicate Detection
+### Material Duplicate Detection
 Checks existing material records during material creation to
 identify potential duplicates and prevent redundant entries.
 
