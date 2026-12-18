@@ -110,6 +110,39 @@ preparation.
 | Development Environment | Visual Studio Code |
 | Operating Environment | Windows |
 
+## Technical Challenges and Solutions
+
+During development and testing, I encountered several challenges
+that required a combination of business understanding, technical
+troubleshooting and process improvements.
+
+| Challenge | Approach |
+|-----------|----------|
+| Duplicate material descriptions | Implemented description normalization and similarity-based validation to identify potential duplicates. |
+| Inconsistent data entry | Introduced controlled dropdowns, mandatory fields and input validations. |
+| Managing existing material records | Imported and validated historical material data to support duplicate verification. |
+| User accountability | Integrated authentication and automatic identification of employees performing transactions. |
+| Access management | Implemented role-based permissions to restrict application functionalities according to user responsibilities. |
+| Tracking approval decisions | Linked approval and rejection details to individual material requests. |
+| Application availability | Configured automatic application startup to support availability after system restarts. |
+| Secure application access | Configured HTTPS communication using SSL/TLS and a reverse proxy. |
+
+## Key Learnings
+
+Working on this project helped me understand how business
+requirements are translated into a functional enterprise application.
+
+Some of my key learnings include:
+
+- Understanding the importance of master data quality in ERP systems.
+- Translating business requirements into application functionalities.
+- Designing relational databases and maintaining data consistency.
+- Implementing business rules and data validation mechanisms.
+- Understanding frontend and backend communication through APIs.
+- Troubleshooting application, database and server-related issues.
+- Understanding authentication and role-based access management.
+- Gaining practical exposure to application deployment.
+
 # Confidentiality
 
 This repository presents a case study of an enterprise application
