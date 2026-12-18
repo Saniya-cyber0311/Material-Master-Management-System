@@ -127,6 +127,23 @@ troubleshooting and process improvements.
 | Application availability | Configured automatic application startup to support availability after system restarts. |
 | Secure application access | Configured HTTPS communication using SSL/TLS and a reverse proxy. |
 
+## Expected Business Impact
+
+The application was developed to address operational challenges
+associated with material master data management and improve
+coordination between departments.
+
+| Business Area | Expected Improvement |
+|---------------|----------------------|
+| Data Quality | Reduced duplicate and inconsistent material records |
+| Operational Efficiency | Reduced manual verification and repetitive activities |
+| Process Standardization | Consistent material creation procedures across departments |
+| Accountability | Improved traceability of material requests and approval decisions |
+| Data Governance | Controlled access and standardized data entry |
+| Reporting | Simplified consolidation and extraction of material records |
+| ERP Readiness | Better preparation of validated material data for SAP processing |
+| Process Visibility | Improved visibility into pending, approved and rejected requests |
+
 ## Key Learnings
 
 Working on this project helped me understand how business
