@@ -43,6 +43,40 @@ challenges.
 - Improve data accuracy and accountability
 - Simplify data consolidation for ERP processing
 
+# Key Features
+
+# Material Duplicate Detection
+Checks existing material records during material creation to
+identify potential duplicates and prevent redundant entries.
+
+### Role-Based Access Control
+Provides users with access to specific application modules
+based on their assigned responsibilities.
+
+### Automated Material ID Generation
+Generates material identification numbers automatically
+based on predefined business requirements.
+
+### Data Validation and Standardization
+Ensures consistency through mandatory field validations,
+controlled dropdowns and standardized data entry.
+
+### Approval and Rejection Management
+Allows authorized users to review material requests,
+approve or reject submissions and provide rejection reasons.
+
+### Request Tracking and Accountability
+Records user identification, submission details and
+approval decisions to maintain accountability.
+
+### Centralized Reporting
+Consolidates material records into a single reporting
+interface with Excel export functionality.
+
+### User Administration
+Enables administrators to manage user accounts, access
+permissions, account status and password resets.
+
 # My Role and Responsibilities
 
 I was involved in multiple stages of the project, from understanding
