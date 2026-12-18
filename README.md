@@ -28,6 +28,42 @@ To address these challenges, I developed a Material Master Management
 System that brings material requests, duplicate verification, approval
 workflows and consolidated reporting into a single platform.
 
+## Application Preview
+
+The following demonstration illustrates the core functionality
+of the Material Master Management System using fictional data
+and a simplified user interface.
+
+The original enterprise application and its confidential
+implementation remain private.
+
+### Dashboard Overview
+
+![Dashboard](overview.png)
+
+<details>
+<summary><b>View Application Screenshots</b></summary>
+
+### 1. Login Portal
+![Login](login.png)
+
+### 2. Material Creation Portal
+![Material Creation](request.png)
+
+### 3. Duplicate Detection
+![Duplicate Detection](duplicate.png)
+
+### 4. Accounts Approval Portal
+![Accounts](accounts.png)
+
+### 5. Consolidated Report
+![Report](report.png)
+
+### 6. Administration Portal
+![Admin](admin.png)
+
+</details>
+
 # Business Problem
 
 The existing material creation process involved several operational
